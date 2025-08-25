@@ -1,0 +1,22 @@
+<nav class="subnav">
+  <ul class="nav">
+    @if (!stocks.length) {
+      <li>Loading stocks...</li>
+    }
+    @for (stock of stocks; track $index) {
+
+      <li class="nav-item" [@slideOut]>
+        @if (stock.change > 0) {
+          <mat-icon>arrow_drop_up</mat-icon>
+        } @else if (stock.change < 0) {
+          <mat-icon>arrow_drop_down</mat-icon>
+        } @else {
+          <mat-icon>arrow_right</mat-icon>
+        }
+        {{ stock.change | currency:'USD':'symbol':'.2' }}
+        - {{ stock.price | currency:'USD':'symbol':'.2' }} {{ stock.symbol }} ({{ stock.name }})
+      </li>
+    }
+
+  </ul>
+</nav>

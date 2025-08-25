@@ -1,0 +1,11 @@
+.cards-container {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px; /* space between cards */
+  flex-wrap: wrap; /* wrap on smaller screens */
+}
+
+.card {
+  flex: 1 1 calc(50% - 16px); /* 2 cards per row with gap */
+  min-width: 200px;           /* optional: prevent cards from shrinking too much */
+}

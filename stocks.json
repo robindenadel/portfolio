@@ -1,0 +1,976 @@
+{
+  "stocks": [
+    {
+      "change": -13.96,
+      "name": "Harte-Hanks, Inc.",
+      "price": 93.64,
+      "symbol": "HHS"
+    },
+    {
+      "change": -17.79,
+      "name": "Interpublic Group of Companies, Inc. (The)",
+      "price": 695.77,
+      "symbol": "IPG"
+    },
+    {
+      "change": -30.82,
+      "name": "Omnicom Group Inc.",
+      "price": 561.41,
+      "symbol": "OMC"
+    },
+    {
+      "change": 5.55,
+      "name": "Tremor Video, Inc.",
+      "price": 380.59,
+      "symbol": "TRMR"
+    },
+    {
+      "change": -13.27,
+      "name": "YuMe, Inc.",
+      "price": 540.15,
+      "symbol": "YUME"
+    },
+    {
+      "change": -4.36,
+      "name": "A10 Networks, Inc.",
+      "price": 219.5,
+      "symbol": "ATEN"
+    },
+    {
+      "change": 13.28,
+      "name": "Arista Networks, Inc.",
+      "price": 388.8,
+      "symbol": "ANET"
+    },
+    {
+      "change": -7.13,
+      "name": "Juniper Networks, Inc.",
+      "price": 115.92,
+      "symbol": "JNPR"
+    },
+    {
+      "change": -21.55,
+      "name": "Silver Spring Networks, Inc.",
+      "price": 134.98,
+      "symbol": "SSNI"
+    },
+    {
+      "change": 6.55,
+      "name": "Dell Technologies Inc.",
+      "price": 97.91,
+      "symbol": "DVMT"
+    },
+    {
+      "change": 24.87,
+      "name": "Fitbit, Inc.",
+      "price": 364.6,
+      "symbol": "FIT"
+    },
+    {
+      "change": -3.36,
+      "name": "Hewlett Packard Enterprise Company",
+      "price": 467.62,
+      "symbol": "HPE"
+    },
+    {
+      "change": -11.11,
+      "name": "HP Inc.",
+      "price": 171.55,
+      "symbol": "HPQ"
+    },
+    {
+      "change": -19.23,
+      "name": "International Business Machines Corporation",
+      "price": 659.08,
+      "symbol": "IBM"
+    },
+    {
+      "change": -7.17,
+      "name": "Teradata Corporation",
+      "price": 513.28,
+      "symbol": "TDC"
+    },
+    {
+      "change": -2.61,
+      "name": "Barracuda Networks, Inc.",
+      "price": 396.06,
+      "symbol": "CUDA"
+    },
+    {
+      "change": -5.54,
+      "name": "Palo Alto Networks, Inc.",
+      "price": 752.51,
+      "symbol": "PANW"
+    },
+    {
+      "change": -23.85,
+      "name": "3D Systems Corporation",
+      "price": 766.6,
+      "symbol": "DDD"
+    },
+    {
+      "change": -8.4,
+      "name": "Amber Road, Inc.",
+      "price": 737.57,
+      "symbol": "AMBR"
+    },
+    {
+      "change": 1.83,
+      "name": "Black Knight Financial Services, Inc.",
+      "price": 280.39,
+      "symbol": "BKFS"
+    },
+    {
+      "change": 13.69,
+      "name": "Box, Inc.",
+      "price": 669.62,
+      "symbol": "BOX"
+    },
+    {
+      "change": -43.33,
+      "name": "ChannelAdvisor Corporation",
+      "price": 300.94,
+      "symbol": "ECOM          "
+    },
+    {
+      "change": 0.02,
+      "name": "Cheetah Mobile Inc.",
+      "price": 791.27,
+      "symbol": "CMCM"
+    },
+    {
+      "change": 18.05,
+      "name": "China Digital TV Holding Co., Ltd.",
+      "price": 736.98,
+      "symbol": "STV"
+    },
+    {
+      "change": 16.62,
+      "name": "Ellie Mae, Inc.",
+      "price": 650.67,
+      "symbol": "ELLI"
+    },
+    {
+      "change": 10.62,
+      "name": "Guidewire Software, Inc.",
+      "price": 192.61,
+      "symbol": "GWRE"
+    },
+    {
+      "change": -28.77,
+      "name": "HubSpot, Inc.",
+      "price": 21.27,
+      "symbol": "HUBS"
+    },
+    {
+      "change": -16.16,
+      "name": "Instructure, Inc.",
+      "price": 209.56,
+      "symbol": "INST"
+    },
+    {
+      "change": 24.32,
+      "name": "IntraLinks Holdings, Inc.",
+      "price": 293.82,
+      "symbol": "IL"
+    },
+    {
+      "change": -16.82,
+      "name": "MiX Telematics Limited",
+      "price": 601.19,
+      "symbol": "MIXT"
+    },
+    {
+      "change": 2.84,
+      "name": "Mobileye N.V.",
+      "price": 260.01,
+      "symbol": "MBLY"
+    },
+    {
+      "change": 20.82,
+      "name": "New Relic, Inc.",
+      "price": 732.83,
+      "symbol": "NEWR"
+    },
+    {
+      "change": 39.34,
+      "name": "NQ Mobile Inc.",
+      "price": 485.5,
+      "symbol": "NQ"
+    },
+    {
+      "change": -45.73,
+      "name": "Oracle Corporation",
+      "price": 703.06,
+      "symbol": "ORCL"
+    },
+    {
+      "change": -16.52,
+      "name": "Paycom Software, Inc.",
+      "price": 527.57,
+      "symbol": "PAYC"
+    },
+    {
+      "change": -23.04,
+      "name": "Q2 Holdings, Inc.",
+      "price": 313.37,
+      "symbol": "QTWO"
+    },
+    {
+      "change": -7.79,
+      "name": "Rosetta Stone",
+      "price": 244.31,
+      "symbol": "RST"
+    },
+    {
+      "change": -15.37,
+      "name": "Salesforce.com Inc",
+      "price": 321.81,
+      "symbol": "CRM"
+    },
+    {
+      "change": -5.2,
+      "name": "SAP SE",
+      "price": 545.52,
+      "symbol": "SAP"
+    },
+    {
+      "change": 5.8,
+      "name": "ServiceNow, Inc.",
+      "price": 654.02,
+      "symbol": "NOW"
+    },
+    {
+      "change": 2.37,
+      "name": "Shopify Inc.",
+      "price": 686.59,
+      "symbol": "SHOP"
+    },
+    {
+      "change": -36.61,
+      "name": "Square, Inc.",
+      "price": 238.57,
+      "symbol": "SQ"
+    },
+    {
+      "change": 3.12,
+      "name": "Tableau Software, Inc.",
+      "price": 560.14,
+      "symbol": "DATA"
+    },
+    {
+      "change": -0.19,
+      "name": "Twilio Inc.",
+      "price": 120.4,
+      "symbol": "TWLO"
+    },
+    {
+      "change": -14.27,
+      "name": "Tyler Technologies, Inc.",
+      "price": 421.86,
+      "symbol": "TYL"
+    },
+    {
+      "change": 30.73,
+      "name": "Veeva Systems Inc.",
+      "price": 585.04,
+      "symbol": "VEEV"
+    },
+    {
+      "change": -23.9,
+      "name": "Vmware, Inc.",
+      "price": 762.9,
+      "symbol": "VMW"
+    },
+    {
+      "change": 3.47,
+      "name": "Workiva Inc.",
+      "price": 398.84,
+      "symbol": "WK"
+    },
+    {
+      "change": -3.77,
+      "name": "Xactly Corporation",
+      "price": 698.87,
+      "symbol": "XTLY"
+    },
+    {
+      "change": 8.39,
+      "name": "58.com Inc.",
+      "price": 681.86,
+      "symbol": "WUBA"
+    },
+    {
+      "change": 32.48,
+      "name": "FactSet Research Systems Inc.",
+      "price": 256.92,
+      "symbol": "FDS"
+    },
+    {
+      "change": -29.88,
+      "name": "InterXion Holding N.V.",
+      "price": 213.29,
+      "symbol": "INXN"
+    },
+    {
+      "change": -2.69,
+      "name": "LINE Corporation",
+      "price": 119.23,
+      "symbol": "LN"
+    },
+    {
+      "change": 9.43,
+      "name": "Model N, Inc.",
+      "price": 575.81,
+      "symbol": "MODN"
+    },
+    {
+      "change": 1.45,
+      "name": "Red Hat, Inc.",
+      "price": 156.98,
+      "symbol": "RHT"
+    },
+    {
+      "change": 17.18,
+      "name": "The Rubicon Project, Inc.",
+      "price": 681.84,
+      "symbol": "RUBI"
+    },
+    {
+      "change": 0.04,
+      "name": "Twitter, Inc.",
+      "price": 392.9,
+      "symbol": "TWTR"
+    },
+    {
+      "change": 22.22,
+      "name": "Aaron&#39;s,  Inc.",
+      "price": 662.26,
+      "symbol": "AAN"
+    },
+    {
+      "change": 16.71,
+      "name": "Aercap Holdings N.V.",
+      "price": 746.58,
+      "symbol": "AER"
+    },
+    {
+      "change": -17.45,
+      "name": "Air Lease Corporation",
+      "price": 619.48,
+      "symbol": "AL"
+    },
+    {
+      "change": 33.96,
+      "name": "Aircastle Limited",
+      "price": 320.86,
+      "symbol": "AYR"
+    },
+    {
+      "change": 31.02,
+      "name": "CAI International, Inc.",
+      "price": 150.62,
+      "symbol": "CAI"
+    },
+    {
+      "change": -1.65,
+      "name": "Exterran Corporation",
+      "price": 597.41,
+      "symbol": "EXTN"
+    },
+    {
+      "change": 10.91,
+      "name": "Korn/Ferry International",
+      "price": 589.45,
+      "symbol": "KFY"
+    },
+    {
+      "change": -13.2,
+      "name": "Neff Corporation",
+      "price": 752.49,
+      "symbol": "NEFF"
+    },
+    {
+      "change": 9.58,
+      "name": "Textainer Group Holdings Limited",
+      "price": 212.79,
+      "symbol": "TGH"
+    },
+    {
+      "change": 24.7,
+      "name": "Triton International Limited",
+      "price": 586.15,
+      "symbol": "TRTN"
+    },
+    {
+      "change": -1.95,
+      "name": "United Rentals, Inc.",
+      "price": 400.74,
+      "symbol": "URI"
+    },
+    {
+      "change": 0.33,
+      "name": "Aerohive Networks, Inc.",
+      "price": 246.62,
+      "symbol": "HIVE"
+    },
+    {
+      "change": -1.86,
+      "name": "Autohome Inc.",
+      "price": 147.43,
+      "symbol": "ATHM"
+    },
+    {
+      "change": -5.31,
+      "name": "Bankrate, Inc.",
+      "price": 513.86,
+      "symbol": "RATE"
+    },
+    {
+      "change": -8.63,
+      "name": "Bitauto Holdings Limited",
+      "price": 481.02,
+      "symbol": "BITA"
+    },
+    {
+      "change": -49.02,
+      "name": "CACI International, Inc.",
+      "price": 540.4,
+      "symbol": "CACI"
+    },
+    {
+      "change": 28.26,
+      "name": "Castlight Health, inc.",
+      "price": 276.76,
+      "symbol": "CSLT"
+    },
+    {
+      "change": -42.18,
+      "name": "Ciber, Inc.",
+      "price": 51.11,
+      "symbol": "CBR"
+    },
+    {
+      "change": -49.36,
+      "name": "Computer Sciences Corporation",
+      "price": 90.75,
+      "symbol": "CSC"
+    },
+    {
+      "change": 22.48,
+      "name": "Convergys Corporation",
+      "price": 706.06,
+      "symbol": "CVG"
+    },
+    {
+      "change": -24.07,
+      "name": "CoreLogic, Inc.",
+      "price": 686.45,
+      "symbol": "CLGX"
+    },
+    {
+      "change": 50.74,
+      "name": "CSRA Inc.",
+      "price": 517.01,
+      "symbol": "CSRA"
+    },
+    {
+      "change": 16.82,
+      "name": "DST Systems, Inc.",
+      "price": 423.96,
+      "symbol": "DST"
+    },
+    {
+      "change": 17.6,
+      "name": "EPAM Systems, Inc.",
+      "price": 295.99,
+      "symbol": "EPAM"
+    },
+    {
+      "change": 23.4,
+      "name": "Evertec, Inc.",
+      "price": 551.55,
+      "symbol": "EVTC"
+    },
+    {
+      "change": -17.25,
+      "name": "Fanf Holdings Limited",
+      "price": 335.99,
+      "symbol": "SFUN"
+    },
+    {
+      "change": 1.16,
+      "name": "Gigamon Inc.",
+      "price": 528.13,
+      "symbol": "GIMO"
+    },
+    {
+      "change": 18.56,
+      "name": "Globant S.A.",
+      "price": 706.1,
+      "symbol": "GLOB"
+    },
+    {
+      "change": 29.27,
+      "name": "GoDaddy Inc.",
+      "price": 400.02,
+      "symbol": "GDDY"
+    },
+    {
+      "change": 2.3,
+      "name": "Infosys Limited",
+      "price": 588.52,
+      "symbol": "INFY"
+    },
+    {
+      "change": 2.13,
+      "name": "Leaf Group Ltd.",
+      "price": 417.63,
+      "symbol": "LFGR"
+    },
+    {
+      "change": -31.1,
+      "name": "Leidos Holdings, Inc.",
+      "price": 384.14,
+      "symbol": "LDOS"
+    },
+    {
+      "change": 26.8,
+      "name": "LifeLock, Inc.",
+      "price": 500.37,
+      "symbol": "LOCK"
+    },
+    {
+      "change": -2.47,
+      "name": "Luxoft Holding, Inc.",
+      "price": 444.43,
+      "symbol": "LXFT"
+    },
+    {
+      "change": -0.77,
+      "name": "Marin Software Incorporated",
+      "price": 49.16,
+      "symbol": "MRIN"
+    },
+    {
+      "change": -29.8,
+      "name": "Ooma, Inc.",
+      "price": 156.11,
+      "symbol": "OOMA"
+    },
+    {
+      "change": -11.48,
+      "name": "PROS Holdings, Inc.",
+      "price": 359.65,
+      "symbol": "PRO"
+    },
+    {
+      "change": 6.98,
+      "name": "Renren Inc.",
+      "price": 517.49,
+      "symbol": "RENN"
+    },
+    {
+      "change": -8.74,
+      "name": "Ringcentral, Inc.",
+      "price": 676.79,
+      "symbol": "RNG"
+    },
+    {
+      "change": -8.49,
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "price": 618.65,
+      "symbol": "SAIC"
+    },
+    {
+      "change": 30.89,
+      "name": "Shutterstock, Inc.",
+      "price": 457.37,
+      "symbol": "SSTK"
+    },
+    {
+      "change": -15.78,
+      "name": "Unisys Corporation",
+      "price": 387.38,
+      "symbol": "UIS"
+    },
+    {
+      "change": 5.66,
+      "name": "Wipro Limited",
+      "price": 129.89,
+      "symbol": "WIT"
+    },
+    {
+      "change": -32.48,
+      "name": "Workday, Inc.",
+      "price": 401.69,
+      "symbol": "WDAY"
+    },
+    {
+      "change": 21.9,
+      "name": "Zendesk, Inc.",
+      "price": 733.64,
+      "symbol": "ZEN"
+    },
+    {
+      "change": -22.39,
+      "name": "Benchmark Electronics, Inc.",
+      "price": 682.96,
+      "symbol": "BHE"
+    },
+    {
+      "change": 13.47,
+      "name": "Celestica, Inc.",
+      "price": 698.65,
+      "symbol": "CLS"
+    },
+    {
+      "change": -43.6,
+      "name": "CTS Corporation",
+      "price": 317.66,
+      "symbol": "CTS"
+    },
+    {
+      "change": 37.67,
+      "name": "Jabil Circuit, Inc.",
+      "price": 239.96,
+      "symbol": "JBL"
+    },
+    {
+      "change": -8.3,
+      "name": "Park Electrochemical Corporation",
+      "price": 603.62,
+      "symbol": "PKE"
+    },
+    {
+      "change": 43.36,
+      "name": "Sparton Corporation",
+      "price": 818.03,
+      "symbol": "SPA"
+    },
+    {
+      "change": -40.66,
+      "name": "Imation Corporation",
+      "price": 597.36,
+      "symbol": "IMN"
+    },
+    {
+      "change": 1.05,
+      "name": "Nimble Storage, Inc.",
+      "price": 429.58,
+      "symbol": "NMBL"
+    },
+    {
+      "change": 27.38,
+      "name": "Pure Storage, Inc. ",
+      "price": 256.22,
+      "symbol": "PSTG"
+    },
+    {
+      "change": 21.87,
+      "name": "Quantum Corporation",
+      "price": 233.42,
+      "symbol": "QTM"
+    },
+    {
+      "change": -13.27,
+      "name": "Actuant Corporation",
+      "price": 733.33,
+      "symbol": "ATU"
+    },
+    {
+      "change": 19.74,
+      "name": "Curtiss-Wright Corporation",
+      "price": 349.32,
+      "symbol": "CW"
+    },
+    {
+      "change": 1.29,
+      "name": "Dover Corporation",
+      "price": 70.75,
+      "symbol": "DOV"
+    },
+    {
+      "change": -0.24,
+      "name": "Eaton Corporation, PLC",
+      "price": 373.23,
+      "symbol": "ETN"
+    },
+    {
+      "change": -9.76,
+      "name": "Graham Corporation",
+      "price": 481.3,
+      "symbol": "GHM"
+    },
+    {
+      "change": -0.08,
+      "name": "Illinois Tool Works Inc.",
+      "price": 673.07,
+      "symbol": "ITW"
+    },
+    {
+      "change": 9.33,
+      "name": "John Bean Technologies Corporation",
+      "price": 632.46,
+      "symbol": "JBT"
+    },
+    {
+      "change": -2.4,
+      "name": "Kadant Inc",
+      "price": 329.62,
+      "symbol": "KAI"
+    },
+    {
+      "change": -3.47,
+      "name": "Manitowoc Food Service, Inc.",
+      "price": 276.74,
+      "symbol": "MFS"
+    },
+    {
+      "change": 1.74,
+      "name": "Milacron Holdings Corp.",
+      "price": 795.75,
+      "symbol": "MCRN"
+    },
+    {
+      "change": 28.96,
+      "name": "Pentair plc.",
+      "price": 511.76,
+      "symbol": "PNR"
+    },
+    {
+      "change": -21.91,
+      "name": "Rexnord Corporation",
+      "price": 59.42,
+      "symbol": "RXN"
+    },
+    {
+      "change": -7.03,
+      "name": "SPX Corporation",
+      "price": 618.97,
+      "symbol": "SPXC"
+    },
+    {
+      "change": 16.08,
+      "name": "SPX FLOW, Inc.",
+      "price": 510.93,
+      "symbol": "FLOW"
+    },
+    {
+      "change": 46.73,
+      "name": "Standex International Corporation",
+      "price": 423.23,
+      "symbol": "SXI"
+    },
+    {
+      "change": -15.69,
+      "name": "Tennant Company",
+      "price": 168.53,
+      "symbol": "TNC"
+    },
+    {
+      "change": -0.05,
+      "name": "AMN Healthcare Services Inc",
+      "price": 401.86,
+      "symbol": "AMN"
+    },
+    {
+      "change": 22.74,
+      "name": "CDI Corporation",
+      "price": 396.65,
+      "symbol": "CDI"
+    },
+    {
+      "change": 10.19,
+      "name": "Insperity, Inc.",
+      "price": 342.86,
+      "symbol": "NSP"
+    },
+    {
+      "change": 15.25,
+      "name": "ManpowerGroup",
+      "price": 400.42,
+      "symbol": "MAN"
+    },
+    {
+      "change": -10.12,
+      "name": "On Assignment, Inc.",
+      "price": 702.64,
+      "symbol": "ASGN"
+    },
+    {
+      "change": 11.27,
+      "name": "Robert Half International Inc.",
+      "price": 386.45,
+      "symbol": "RHI"
+    },
+    {
+      "change": 4.98,
+      "name": "StarTek, Inc.",
+      "price": 317.26,
+      "symbol": "SRT"
+    },
+    {
+      "change": 9.29,
+      "name": "Team Health Holdings, Inc.",
+      "price": 59.89,
+      "symbol": "TMH"
+    },
+    {
+      "change": -35.49,
+      "name": "TrueBlue, Inc.",
+      "price": 748.8,
+      "symbol": "TBI"
+    },
+    {
+      "change": 39.81,
+      "name": "Zhaopin Limited",
+      "price": 443.98,
+      "symbol": "ZPIN"
+    },
+    {
+      "change": 10.54,
+      "name": "L3 Technologies, Inc.",
+      "price": 624.77,
+      "symbol": "LLL"
+    },
+    {
+      "change": -19.45,
+      "name": "Motorola Solutions, Inc.",
+      "price": 596.16,
+      "symbol": "MSI"
+    },
+    {
+      "change": 4.02,
+      "name": "Nokia Corporation",
+      "price": 786.68,
+      "symbol": "NOK"
+    },
+    {
+      "change": -27.67,
+      "name": "NTT DOCOMO, Inc",
+      "price": 687.79,
+      "symbol": "DCM"
+    },
+    {
+      "change": 20.97,
+      "name": "Synnex Corporation",
+      "price": 335.27,
+      "symbol": "SNX"
+    },
+    {
+      "change": 7.68,
+      "name": "Advanced Semiconductor Engineering, Inc.",
+      "price": 279.02,
+      "symbol": "ASX"
+    },
+    {
+      "change": 17.96,
+      "name": "AU Optronics Corp",
+      "price": 604.11,
+      "symbol": "AUO"
+    },
+    {
+      "change": 24.28,
+      "name": "DAQO New Energy Corp.",
+      "price": 419.44,
+      "symbol": "DQ"
+    },
+    {
+      "change": -4.09,
+      "name": "Exar Corporation",
+      "price": 118.15,
+      "symbol": "EXAR"
+    },
+    {
+      "change": -36.39,
+      "name": "Inphi Corporation",
+      "price": 254.37,
+      "symbol": "IPHI"
+    },
+    {
+      "change": -14.03,
+      "name": "InvenSense, Inc.",
+      "price": 373.27,
+      "symbol": "INVN"
+    },
+    {
+      "change": 24.46,
+      "name": "JinkoSolar Holding Company Limited",
+      "price": 296.03,
+      "symbol": "JKS"
+    },
+    {
+      "change": -10.91,
+      "name": "Kyocera Corporation",
+      "price": 449.07,
+      "symbol": "KYO"
+    },
+    {
+      "change": -27.04,
+      "name": "MagnaChip Semiconductor Corporation",
+      "price": 706.19,
+      "symbol": "MX"
+    },
+    {
+      "change": -0.82,
+      "name": "MaxLinear, Inc",
+      "price": 210.5,
+      "symbol": "MXL"
+    },
+    {
+      "change": -7.23,
+      "name": "NeoPhotonics Corporation",
+      "price": 216.24,
+      "symbol": "NPTN"
+    },
+    {
+      "change": -44.61,
+      "name": "Renesola Ltd.",
+      "price": 10.24,
+      "symbol": "SOL"
+    },
+    {
+      "change": 24.04,
+      "name": "Semiconductor  Manufacturing International Corporation",
+      "price": 487.46,
+      "symbol": "SMI"
+    },
+    {
+      "change": 34.56,
+      "name": "Sequans Communications S.A.",
+      "price": 263.85,
+      "symbol": "SQNS"
+    },
+    {
+      "change": 24.29,
+      "name": "STMicroelectronics N.V.",
+      "price": 486.77,
+      "symbol": "STM"
+    },
+    {
+      "change": 0.7,
+      "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+      "price": 730.13,
+      "symbol": "TSM"
+    },
+    {
+      "change": 3.61,
+      "name": "Trina Solar Limited",
+      "price": 631.82,
+      "symbol": "TSL"
+    },
+    {
+      "change": 4.76,
+      "name": "United Microelectronics Corporation",
+      "price": 75.02,
+      "symbol": "UMC"
+    },
+    {
+      "change": 7.39,
+      "name": "Yingli Green Energy Holding Company Limited",
+      "price": 60.53,
+      "symbol": "YGE"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+@if (service.show) {
+  <mat-card class="alert" [ngClass]="service.type">
+    <mat-card-content class="flex items-center">
+      <mat-icon class="mr-2">
+        @if (service.type === 'success') { check_circle }
+        @else if (service.type === 'warning') { warning }
+        @else if (service.type === 'danger') { error }
+        @else { info }
+      </mat-icon>
+
+      <span>{{ service.message }}</span>
+
+      <button mat-icon-button class="ml-auto" (click)="service.close()">
+        <mat-icon>close</mat-icon>
+      </button>
+    </mat-card-content>
+  </mat-card>
+}
